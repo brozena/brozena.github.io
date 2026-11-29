@@ -8,15 +8,12 @@ redirect_from:
 
 I'm a PhD candidate at [Penn State University](https://ist.psu.edu/prospective/graduate/phd-informatics) in the [Wellbeing and Health Innovation Lab](https://whilab.org) advised by [Dr Saeed Abdullah](https://saeedabdullah.com). **I work where digital health, mental health informatics, and financial technologies meet.**
 
-My CV is available [here](assets/BrozenaCV.pdf). I'm supported by the National Science Foundation via the [Graduate Research Fellowship Program](https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program) and have received support from the [National Institute of Mental Health](https://reporter.nih.gov/project-details/10575894).
 
-The American Psychiatric Association (APA) considers "engaging in unrestrained buying sprees or foolish business investments" as part of the diagnostic criteria for bipolar disorder, a chronic, episodic and serious mental illness. The APA considers this to have "a high potential for painful consequences."
+The American Psychiatric Association (APA) considers "engaging in unrestrained buying sprees or foolish business investments" as part of the diagnostic criteria for bipolar disorder. The APA considers this to have "a high potential for painful consequences." **I research how fintech might help with the unique financial challenges faced by those living with bipolar disorder**.
 
-I research **how fintech might help** with the unique financial challenges faced by **those living with bipolar disorder**. 
+My CV is available [here](assets/BrozenaCV.pdf). 
 
-**I aim (1) to surface the common stories** surrounding these pervasive, understudied, and complex set of issues, and **(2) to collect [usable evidence](https://pubmed.ncbi.nlm.nih.gov/30272059/)** regarding how fintech-based digital health interventions might appropriately, respectfully, and privately support those individuals **who want support** in managing their financial lives while living with this condition. These interventions can range from passive to active, from early informational warnings at varied levels of granularity to urgent (self-prescribed) behavioral controls — always revocable.
-
-I have explored how individuals' **privacy preferences regarding [financial data sharing with care partners](https://doi.org/10.1145/3613904.3642645)** vary among demographic groups along with assessing the role that adverse clinical or financial life play in individuals' acceptance of **[involving trusted third parties in fintech-enabled digital interventions](https://doi.org/10.31234/osf.io/syrwu_v2)**. Currently I am investigating (1) how minimally-collected, de-identified financial data might be predictive of latent illness states, and (2) which fintech-enabled digital interventions are most preferred by this population.
+I'm supported by the National Science Foundation via the [Graduate Research Fellowship Program](https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program) and have received support from the [National Institute of Mental Health](https://reporter.nih.gov/project-details/10575894).
 
 <span data-nosnippet>I am a [long-time](https://sites.psu.edu/standuppsu/jeff-brozena/) (👴) advocate for mental health issues and am open about living with bipolar disorder. If this sort of thing interests you, **you may want to check out my essay [Nobody Falls Halfway](/nobody-falls-halfway/)**.</span>
 
