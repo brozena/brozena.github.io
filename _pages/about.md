@@ -8,10 +8,9 @@ redirect_from:
 
 I'm a PhD candidate at [Penn State University](https://ist.psu.edu/prospective/graduate/phd-informatics) in the [Wellbeing and Health Innovation Lab](https://whilab.org) advised by [Dr Saeed Abdullah](https://saeedabdullah.com). **I work where digital health, mental health informatics, and financial technologies meet.**
 
+My CV is available [here](/assets/BrozenaCV.pdf). 
 
 The American Psychiatric Association (APA) considers "engaging in unrestrained buying sprees or foolish business investments" as part of the diagnostic criteria for bipolar disorder. The APA considers this to have "a high potential for painful consequences." **I research how fintech might help with the unique financial challenges faced by those living with bipolar disorder**.
-
-My CV is available [here](assets/BrozenaCV.pdf). 
 
 I'm supported by the National Science Foundation via the [Graduate Research Fellowship Program](https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program) and have received support from the [National Institute of Mental Health](https://reporter.nih.gov/project-details/10575894).
 
