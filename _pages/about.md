@@ -8,7 +8,7 @@ redirect_from:
 
 **I'm a mixed-methods researcher working where digital health, mental health, and finance meet.**
 
-**[CV](/assets/BrozenaCV.pdf)**
+
 
 ## What I do
 
@@ -17,6 +17,8 @@ redirect_from:
 **Survey experiments on sensitive topics:** Factorial vignettes (N=980) and MaxDiff (N=150) / discrete-choice designs assessing financial data sharing and intervention feature preferences in bipolar disorder.
 
 **Research operations:** Designed and executed study protocols that preserved participant privacy, trust, and safety; data governance of sensitive financial and health data.
+
+[Full CV is available here](/assets/BrozenaCV.pdf).
 
 ## Selected work
 
