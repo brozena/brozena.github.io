@@ -25,7 +25,7 @@ redirect_from:
 *How might objective financial data support the financial stability of people living with bipolar disorder?*
 
 - **Acceptability (N=980).** Factorial vignette experiments measuring comfort with first- and third-party financial data sharing.
-- **Feasibility (N=50).** Two-year retrospective transaction histories (67,000 transactions) linked to monthly LCM-R mood severity logs.
+- **Feasibility (N=50).** Collected two years of retrospective transaction histories (67,000 transactions) linked to monthly LCM-R mood severity logs.
 - **Feature-ranking preference (N=150).** MaxDiff scaling of intervention features, translated into concrete design recommendations. 
 
 ## Background
