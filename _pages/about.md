@@ -6,41 +6,32 @@ redirect_from:
   - /about.html
 ---
 
-I'm a PhD candidate at [Penn State University](https://ist.psu.edu/prospective/graduate/phd-informatics) in the [Wellbeing and Health Innovation Lab](https://whilab.org) advised by [Dr Saeed Abdullah](https://saeedabdullah.com). **I work where digital health, mental health informatics, and financial technologies meet.**
+**I'm a mixed-methods researcher working where digital health, mental health, and finance meet.**
 
-My CV is available [here](/assets/BrozenaCV.pdf). 
+**[CV](/assets/BrozenaCV.pdf)**
 
-The American Psychiatric Association (APA) considers "engaging in unrestrained buying sprees or foolish business investments" as part of the diagnostic criteria for bipolar disorder. The APA considers this to have "a high potential for painful consequences." **I research how fintech might help with the unique financial challenges faced by those living with bipolar disorder**.
+## What I do
 
-I'm supported by the National Science Foundation via the [Graduate Research Fellowship Program](https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program) and have received support from the [National Institute of Mental Health](https://reporter.nih.gov/project-details/10575894).
+**Research in high-acuity clinical populations:** Recruited adults with bipolar disorder (N=50) to collect two continuous years of retrospective financial transactions and monthly mood logs.
 
-<span data-nosnippet>I am a [long-time](https://sites.psu.edu/standuppsu/jeff-brozena/) (👴) advocate for mental health issues and am open about living with bipolar disorder. If this sort of thing interests you, **you may want to check out my essay [Nobody Falls Halfway](/nobody-falls-halfway/)**.</span>
+**Survey experiments on sensitive topics:** Factorial vignettes (N=980) and MaxDiff (N=150) / discrete-choice designs assessing financial data sharing and intervention feature preferences in bipolar disorder.
 
-<br>
+**Research operations:** Designed and executed study protocols that preserved participant privacy, trust, and safety; data governance of financial and health data.
 
-## Selected Publications and Presentations
+## Selected work
 
-### Assessing Acceptance and Privacy Preferences of Third Party Financial Data Sharing in Bipolar Disorder
+### Supportive fintech for bipolar disorder
 
-**Jeff Brozena**, Johnna Blair, Dahlia Mukherjee, Erika F.H. Saunders, M.D., Thomas Richardson, Mark Matthews, and Saeed Abdullah. In submission. <br> [[preprint](https://doi.org/10.48550/arXiv.2610.04042)] [[poster](https://doi.org/10.5281/zenodo.23114027)]
+*How might objective financial data support the financial stability of people living with bipolar disorder?*
 
-### Mapping Financial Behavior in Bipolar Disorder: Development of a Dataset Linking Spending Habits to Mood Fluctuations 
+- **Acceptability (N=980).** Factorial vignette experiments measuring comfort with first- and third-party financial data sharing.
+- **Feasibility (N=50).** Two-year retrospective transaction histories (67,000 transactions) linked to monthly LCM-R mood severity logs.
+- **Feature-ranking preference (N=150).** MaxDiff scaling of intervention features, translated into concrete design recommendations. 
 
-**Jeff Brozena**, Johnna Blair, Dahlia Mukherjee, Erika F.H. Saunders, M.D., Saeed Abdullah. 2026. To be presented at the 28th Annual Conference of the International Society for Bipolar Disorders, Vancouver, Canada, September 2026; Poster presented at Penn State College of Medicine Psychiatry and Behavioral Health Research Conference, Hershey, PA, April 2026. **Awarded Exemplary Graduate Student Research Poster**. <br> [[poster](https://doi.org/10.5281/zenodo.23114162)]
+## Background
 
-### Evidence-based Digital Design: Utilizing MaxDiff Findings to Guide the Development of Financial Interventions in Bipolar Disorder
+**PhD, Informatics -  Penn State** (2021–present)<br> Advised by [Saeed Abdullah](https://saeedabdullah.com) in the [Wellbeing and Health Innovation Lab](https://whilab.org). Supported by the **[National Science Foundation GRFP](https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program)** and the [National Institute of Mental Health](https://reporter.nih.gov/project-details/10575894).
 
-**Jeff Brozena**, Saeed Abdullah. To be presented at the 28th Annual Conference of the International Society for Bipolar Disorders, Vancouver, Canada, September 2026. <br> [[poster](https://doi.org/10.5281/zenodo.23114255)]
+**Director of Operations — Smiles 4 Keeps Pediatric Dentistry** (2011–2017)<br> Led end-to-end digital transformation of one of the country's largest privately held Medicaid pediatric dental groups (40,000+ children annually). Trained 100+ staff, made the business legible to third parties during due diligence, and supported its sale. Invited speaker, American Academy of Pediatric Dentistry (5,000 attendees), on digitization and compliant record-keeping.
 
-### Eight Years of Autonomic Monitoring: An N-of-1 Longitudinal Study of Wearable-derived HRV Anomalies and Self-reported Mood Logs 
-
-**Jeff Brozena**, Saeed Abdullah, Lan Kong, Erika F.H. Saunders, Guodong Liu. To be presented at the 28th Annual Conference of the International Society for Bipolar Disorders, Vancouver, Canada, September 2026. <br> [[poster](https://doi.org/10.5281/zenodo.23193986)]
-
-### Supportive Fintech for Individuals with Bipolar Disorder: Financial Data Sharing Preferences to Support Longitudinal Care Management
-
-**Jeff Brozena**, Johnna Blair, Thomas Richardson, Mark Matthews, Dahlia Mukherjee, Erika F. H. Saunders, Saeed Abdullah. *Proceedings of the CHI Conference on Human Factors in Computing Systems* (2024) <br> [[paper](https://doi.org/10.1145/3613904.3642645)]
-
-### Financial Technologies (fintech) for Mental Health: The Potential of Objective Financial Data to Better Understand the Relationships Between Financial Behavior and Mental Health
-
-Johnna Blair, **Jeff Brozena**, Mark Matthews, Thomas Richardson & Saeed Abdullah. *Frontiers in Psychiatry* (2023) <br> [[paper](https://doi.org/10.3389/fpsyt.2022.810057)]
-
+<span data-nosnippet>I am a [long-time](https://sites.psu.edu/standuppsu/jeff-brozena/) advocate for mental health issues. If this interests you, you may want to read my essay [Nobody Falls Halfway](/nobody-falls-halfway/).</span>
