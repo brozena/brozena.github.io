@@ -16,7 +16,7 @@ redirect_from:
 
 **Survey experiments on sensitive topics:** Factorial vignettes (N=980) and MaxDiff (N=150) / discrete-choice designs assessing financial data sharing and intervention feature preferences in bipolar disorder.
 
-**Research operations:** Designed and executed study protocols that preserved participant privacy, trust, and safety; data governance of financial and health data.
+**Research operations:** Designed and executed study protocols that preserved participant privacy, trust, and safety; data governance of sensitive financial and health data.
 
 ## Selected work
 
