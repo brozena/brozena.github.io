@@ -8,15 +8,15 @@ redirect_from:
 
 **I'm a mixed-methods researcher working where digital health, mental health, and finance meet.**
 
+I take a quant UX approach to create [usable evidence](https://pubmed.ncbi.nlm.nih.gov/30272059/) in order to inform digital financial health intervention design.
 
+I'm working to understand how fintech-equipped interfaces might support the financial lives of people living with this condition. For example, what would _financial_ advance care planning look like for people who wanted it? How might novel digital interventions incorporate open banking data to support those plans? How do certain adverse clinical and financial life events commonly experienced by this population influence how comfortable people feel about involving trusted others in financial interventions?
 
-## What I do
+I've collaborated with clinicians, digital health researchers, and people with lived experience to understand what is (and what's not!) feasible, acceptable, and possible if we involve financial data into clinically-meaningful contexts.
 
-**Research in high-acuity clinical populations:** Recruited adults with bipolar disorder (N=50) to collect two continuous years of retrospective financial transactions and monthly mood logs.
+## Tools
 
-**Survey experiments on sensitive topics:** Factorial vignettes (N=980) and MaxDiff (N=150) / discrete-choice designs assessing financial data sharing and intervention feature preferences in bipolar disorder.
-
-**Research operations:** Designed and executed study protocols that preserved participant privacy, trust, and safety; data governance of sensitive financial and health data.
+Python, R, `lme4` for multilevel modeling, [`marginaleffects`](https://marginaleffects.com/) for posthoc analysis, [`altair`](https://github.com/vega/altair) for visualization, [`hmmTMB`](https://github.com/TheoMichelot/hmmTMB) for hidden Markov models in a multilevel framework. [Sawtooth Software](https://sawtoothsoftware.com/) (who kindly [awarded me a grant](https://sawtoothsoftware.com/academics/grants/grant-recipients/jeff-brozena)) for survey deployment. At home in Linux/Unix environments.
 
 [Full CV is available here](/assets/BrozenaCV.pdf).
 
